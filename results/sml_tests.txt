@@ -1,0 +1,41 @@
+Standard ML of New Jersey v110.79 [built: Mon Apr 22 10:14:55 2024]
+PASS  max(5,8) = 8
+PASS  max(8,5) = 8
+PASS  max of equal values
+PASS  max of negatives
+PASS  max is symmetric and >= both inputs (2601 pairs)
+PASS  fact(0) = 1
+PASS  fact(1) = 1
+PASS  fact(5) = 120
+PASS  fact(12) = 479001600
+PASS  fact n = n * fact(n-1) for n in 1..12
+PASS  fact(13) is exact, or raises Overflow when int is too small
+PASS  factBig 13 = 6227020800
+PASS  factBig 20 = 2432902008176640000
+PASS  fib first ten values
+PASS  fib(27) = 317811
+PASS  fibPM agrees with fib for 0..22
+PASS  #1 t = 1
+PASS  #2 t = true
+PASS  #3 t = (1,2)
+PASS  length [] = 0
+PASS  length [1,7,5] = 3
+PASS  length of strings
+PASS  length agrees with List.length (500 random lists)
+PASS  isEmpty []
+PASS  isEmpty [1] is false
+PASS  isEmpty works on real list
+PASS  isEmpty agrees with null (500 random lists)
+PASS  int * real value
+PASS  (int * real) -> int
+PASS  addFloor with negative real
+PASS  bool list
+PASS  bool list list
+PASS  f(3, 9.0) = 3.0
+PASS  f(4, 9.0) = 9.0
+PASS  add5 []
+PASS  add5 [1,2,3]
+PASS  add5Map [1,2,3]
+PASS  add5 and add5Map agree (500 random lists)
+PASS  add5 preserves length
+SML summary: 39 passed, 0 failed

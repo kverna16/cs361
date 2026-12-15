@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SML/NJ and SWI-Prolog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y smlnj swi-prolog-nox
+      - name: Run all tests
+        run: bash run_tests.sh

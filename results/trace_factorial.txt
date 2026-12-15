@@ -1,0 +1,11 @@
+ T [31] Call: factorial(4, _5298)
+ T [40] Call: factorial(3, _6164)
+ T [49] Call: factorial(2, _6900)
+ T [58] Call: factorial(1, _7636)
+ T [67] Call: factorial(0, _8372)
+ T [67] Exit: factorial(0, 1)
+ T [58] Exit: factorial(1, 1)
+ T [49] Exit: factorial(2, 2)
+ T [40] Exit: factorial(3, 6)
+ T [31] Exit: factorial(4, 24)
+Result: X = 24

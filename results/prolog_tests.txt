@@ -1,0 +1,67 @@
+SWI-Prolog version 9.0.4 for x86_64-linux
+
+## prolog/tests/append_as_printed.plt
+% PL-Unit: append_as_printed passed
+% All 2 tests passed
+
+## prolog/tests/bsort.plt
+% PL-Unit: bsort passed
+% All 506 tests passed
+
+## prolog/tests/cut.plt
+% PL-Unit: cut passed
+% All 203 tests passed
+
+## prolog/tests/exercise_lists.plt
+% PL-Unit: exercises17_19 passed
+% All 507 tests passed
+
+## prolog/tests/explicit_definitions.plt
+% PL-Unit: explicit_definitions passed
+% All 605 tests passed
+
+## prolog/tests/family.plt
+% PL-Unit: family_given_facts passed
+% PL-Unit: family_three_generations passed
+% All 10 tests passed
+
+## prolog/tests/functions.plt
+% PL-Unit: exercise15 passed
+% PL-Unit: exercise16 passed
+% All 707 tests passed
+
+## prolog/tests/likes.plt
+% PL-Unit: likes passed
+% All 5 tests passed
+
+## prolog/tests/lists.plt
+% PL-Unit: slide_lists passed
+% All 306 tests passed
+
+## prolog/tests/logic.plt
+% PL-Unit: propositional passed
+% PL-Unit: aristotle passed
+% PL-Unit: royal_family passed
+% All 9 tests passed
+
+## prolog/tests/math.plt
+% PL-Unit: exercises11_12 passed
+% All 11 tests passed
+
+## prolog/tests/recursion.plt
+% PL-Unit: recursion passed
+% All 128 tests passed
+
+## prolog/tests/resolution.plt
+% PL-Unit: resolution passed
+% All 2 tests passed
+
+## prolog/tests/talkswith.plt
+% PL-Unit: talkswith passed
+% All 5 tests passed
+
+## prolog/tests/unification_and_builtins.plt
+% PL-Unit: unification passed
+% PL-Unit: exercise10_operators passed
+% PL-Unit: language_slide passed
+% All 121 tests passed
